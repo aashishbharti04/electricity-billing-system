@@ -55,11 +55,16 @@ features**.
 
 ## 📸 Screenshots
 
-> _Screenshots / terminal recordings go here. Replace the placeholders below._
+| Main Menu | Billing |
+| --------- | ------- |
+| ![Main menu, error and exit states with footer](docs/screenshots/menu.png) | ![Itemised bill with late fine and GST](docs/screenshots/billing.png) |
 
-| Main Menu | Billing | Customer Details |
-| --------- | ------- | ---------------- |
-| _add `docs/screenshots/menu.png`_ | _add `docs/screenshots/billing.png`_ | _add `docs/screenshots/details.png`_ |
+**Customer details & transaction history**
+
+![Customer details, transaction history and empty state](docs/screenshots/details.png)
+
+> These images are rendered from **real application output**. Regenerate them with:
+> `FORCE_COLOR=1 python scripts/capture_screens.py && python scripts/render_screens.py`
 
 ## 🧰 Tech Stack
 

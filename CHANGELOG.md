@@ -25,6 +25,9 @@ billing with late fines and GST, detail views, and the billing chart).
 - Full documentation set (`docs/`), open-source community files, GitHub issue/PR
   templates, and a CI workflow (lint, build, tests).
 - Packaging via `pyproject.toml`, exposing an `ebs` console command.
+- `FORCE_COLOR` support in the UI (alongside `NO_COLOR`).
+- Documentation screenshots generated from real application output, plus the
+  capture/render tooling under `scripts/` (`docs/screenshots/`).
 
 ### Changed
 - All database access now uses **parameterised queries** (was string formatting).

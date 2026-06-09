@@ -1,0 +1,9 @@
+
+[1m[35mNew Transaction[0m
+[34mℹ You have consumed 72 units of electricity.[0m
+  Rate         : Rs.150.0 per unit
+  Base amount  : Rs.10800.0
+[33m⚠ Overdue by 15 day(s); fine = Rs.450.0[0m
+  GST (15%)    : Rs.1687.5
+  [1mTotal payable: Rs.12937.5[0m
+[32m✔ Transaction successful. You have paid the bill.[0m

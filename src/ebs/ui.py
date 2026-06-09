@@ -39,7 +39,11 @@ try:  # Optional: makes ANSI codes work on legacy Windows terminals.
 except ImportError:  # pragma: no cover - colorama is optional.
     pass
 
-_COLOR_ENABLED = sys.stdout.isatty() and os.getenv("NO_COLOR") is None
+# Colours are enabled for interactive terminals (or when FORCE_COLOR is set) and
+# can always be disabled with NO_COLOR (see https://no-color.org/).
+_COLOR_ENABLED = (sys.stdout.isatty() or bool(os.getenv("FORCE_COLOR"))) and (
+    os.getenv("NO_COLOR") is None
+)
 
 
 def _c(code: str) -> str:
@@ -81,9 +85,9 @@ def footer() -> None:
     """Print the professional footer with contact info and social links."""
     line = "─" * 60
     print(f"\n{DIM}{line}{RESET}")
-    print(f"{BOLD}Contact:{RESET} {CONTACT_EMAIL}")
-    links = "   ".join(f"{name}: {url}" for name, url in SOCIAL_LINKS.items())
-    print(f"{DIM}{links}{RESET}")
+    print(f"{BOLD}Contact:{RESET}  {CONTACT_EMAIL}")
+    for name, url in SOCIAL_LINKS.items():
+        print(f"{DIM}{name:>9}:{RESET} {CYAN}{url}{RESET}")
     print(f"{DIM}© {APP_NAME}. All rights reserved.{RESET}")
     print(f"{DIM}Open source — free for educational, learning and community use.{RESET}")
     print(f"{DIM}{line}{RESET}")
