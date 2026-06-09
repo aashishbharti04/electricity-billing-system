@@ -1,0 +1,5 @@
+# Runtime dependencies
+mysql-connector-python>=8.0
+python-dotenv>=1.0
+matplotlib>=3.5      # optional: used only for the billing chart
+colorama>=0.4        # optional: enables coloured output on Windows

@@ -1,0 +1,9 @@
+# Normalise line endings: use LF in the repository for text files.
+* text=auto eol=lf
+
+# Treat these as binary (never modify line endings)
+*.docx binary
+*.pptx binary
+*.png binary
+*.jpg binary
+*.ico binary
